@@ -50,7 +50,7 @@ jobs:
           scope: "*//CTNR - FORME/mend-actions-maven-example"
 
       - name: Upload SARIF report
-        uses: github/codeql-action/upload-sarif@v3
+        uses: github/codeql-action/upload-sarif@v4
         with:
           sarif_file: results.sarif
 
